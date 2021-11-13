@@ -1,2 +1,1 @@
-Welcome to the rails wiki!
-==[[https://res.cloudinary.com/drddmdkvv/image/upload/v1636831799/Screenshot_from_2021-11-11_22-26-34_absjee.png][ER-диаграмму проекта TestGuru]]==
+[[https://res.cloudinary.com/drddmdkvv/image/upload/v1636831799/Screenshot_from_2021-11-11_22-26-34_absjee.png]]
